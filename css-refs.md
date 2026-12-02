@@ -1,5 +1,7 @@
 # Element references in CSS: `ref-name` and `ref-scope`
 
+Discussion: [w3c/csswg-drafts#14840](https://github.com/w3c/csswg-drafts/issues/14840)
+
 **TL;DR:** A general way to name an element from CSS (`ref-name`), bound the visibility of that name (`ref-scope`), and point at it from any feature that needs to reference another element (via a bare `<dashed-ident>` or a `ref(<dashed-ident>)`) . A generalization of `anchor-name` / `anchor-scope`.
 
 ## Problem
